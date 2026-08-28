@@ -1,0 +1,4 @@
+interface:
+  display_name: "MinerU Contract Review"
+  short_description: "Review MinerU contract fields, evidence, and BOQ completeness."
+  default_prompt: "Use $mineru-contract-extractor to extract these contracts and report missing or unverified fields."

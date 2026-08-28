@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Local configuration
+.env
+.env.*
+
+# Contract inputs and generated results
+test-results/
+*.mineru.json
+*.extracted.json
+*.diagnostic.json
+summary.json
+_normalized/
+_order_input/
+
+# Local release archives
+mineru-contract-extractor*.zip
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db

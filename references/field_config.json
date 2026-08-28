@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "contract": {
+    "contract_name": {
+      "display_name": "合同名称",
+      "aliases": [
+        "合同名称",
+        "合同名",
+        "项目名称"
+      ],
+      "required": true
+    },
+    "contract_number": {
+      "display_name": "合同编号",
+      "aliases": [
+        "合同编号",
+        "合同号",
+        "协议编号"
+      ],
+      "required": true
+    },
+    "delivery_address": {
+      "display_name": "签收地址（交付地点）",
+      "aliases": [
+        "签收地址",
+        "交付地点",
+        "交货地点",
+        "收货地址",
+        "交付地址"
+      ],
+      "required": true
+    },
+    "receiver": {
+      "display_name": "签收人",
+      "aliases": [
+        "签收人",
+        "收货人",
+        "收件人"
+      ],
+      "required": true
+    },
+    "account_period": {
+      "display_name": "账期",
+      "aliases": [
+        "账期",
+        "付款期限",
+        "付款账期"
+      ],
+      "required": true
+    },
+    "contract_signing_date": {
+      "display_name": "合同签署日期",
+      "aliases": [
+        "合同签署日期",
+        "合同签订日期",
+        "签署日期",
+        "签订日期"
+      ],
+      "required": true
+    },
+    "effective_date": {
+      "display_name": "合同生效日期",
+      "aliases": [
+        "合同生效日期",
+        "生效日期",
+        "生效时间"
+      ],
+      "required": true
+    },
+    "expiry_date": {
+      "display_name": "合同到期日期",
+      "aliases": [
+        "合同到期日期",
+        "到期日期",
+        "终止日期",
+        "有效期至",
+        "截止日期"
+      ],
+      "required": true
+    },
+    "tax_inclusive_total": {
+      "display_name": "合同含税总金额",
+      "aliases": [
+        "合同含税总金额",
+        "含税总金额",
+        "合同含税金额",
+        "tax_inclusive_total",
+        "货物总金额",
+        "货物总金额（含税）",
+        "总货款"
+      ],
+      "required": true
+    },
+    "currency": {
+      "display_name": "币种",
+      "aliases": [
+        "币种",
+        "货币种类"
+      ],
+      "required": true
+    },
+    "payment_method": {
+      "display_name": "付款方式",
+      "aliases": [
+        "付款方式",
+        "支付方式",
+        "结算方式"
+      ],
+      "required": true
+    },
+    "invoice_type": {
+      "display_name": "发票类型",
+      "aliases": [
+        "发票类型",
+        "发票种类",
+        "开票类型"
+      ],
+      "required": true
+    },
+    "tax_rate": {
+      "display_name": "税率",
+      "aliases": [
+        "税率",
+        "增值税率"
+      ],
+      "required": true
+    }
+  },
+  "distributor": {
+    "certification_identity": {
+      "display_name": "经销商认证身份",
+      "aliases": [
+        "经销商认证身份",
+        "认证身份",
+        "授权级别"
+      ],
+      "required": false
+    },
+    "bank_account": {
+      "display_name": "银行账户",
+      "aliases": [
+        "银行账号",
+        "银行账户",
+        "账号"
+      ],
+      "required": false
+    },
+    "profit": {
+      "display_name": "利润",
+      "aliases": [
+        "利润",
+        "利润率",
+        "毛利率",
+        "返利"
+      ],
+      "required": false
+    },
+    "contact_address": {
+      "display_name": "联系地址",
+      "aliases": [
+        "联系地址",
+        "地址"
+      ],
+      "required": false
+    },
+    "contact_name": {
+      "display_name": "联系人",
+      "aliases": [
+        "联系人",
+        "联络人"
+      ],
+      "required": false
+    },
+    "contact_phone": {
+      "display_name": "联系电话",
+      "aliases": [
+        "联系电话",
+        "联系人电话",
+        "电话",
+        "手机"
+      ],
+      "required": false
+    },
+    "contact_email": {
+      "display_name": "联系邮箱",
+      "aliases": [
+        "联系邮箱",
+        "邮箱",
+        "Email",
+        "E-mail"
+      ],
+      "required": false
+    },
+    "经销商等级": {
+      "display_name": "经销商等级",
+      "aliases": [
+        "经销商等级",
+        "授权级别"
+      ],
+      "required": false
+    }
+  }
+}
